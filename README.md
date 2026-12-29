@@ -2,5 +2,5 @@
 
 Hello this is our git and github tutorial.
 
-change is also done heres
-
+And im learing the github tutorail 
+currently im in starting mode situation and im learing github basics
